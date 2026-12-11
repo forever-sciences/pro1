@@ -1,0 +1,12 @@
+{
+  "name": "venue-booking-platform",
+  "version": "1.0.0",
+  "description": "跨端场馆预约与管理系统（后端 + Web管理后台 + 微信小程序）",
+  "scripts": {
+    "backend:start": "cd backend && node src/app.js",
+    "backend:dev": "cd backend && node --watch src/app.js",
+    "web:dev": "cd web-admin && npm.cmd run dev",
+    "web:build": "cd web-admin && npm.cmd run build",
+    "install:all": "cd backend && npm.cmd install && cd ../web-admin && npm.cmd install"
+  }
+}
